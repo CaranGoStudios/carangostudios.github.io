@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carango Studios — Juegos y Apps</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181b22;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #3b82f6;
+      --border: #262a34;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      padding: 2rem 1rem;
+    }
+    main { max-width: 680px; width: 100%; }
+    header {
+      text-align: center;
+      padding: 2.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 2.2rem; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); margin-top: 0.5rem; }
+    section { margin-top: 2rem; }
+    h2 { font-size: 1.25rem; margin-bottom: 1rem; color: var(--accent); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Carango Studios</h1>
+      <p class="subtitle">Desarrollo independiente de videojuegos y aplicaciones móviles</p>
+    </header>
+
+    <section>
+      <h2>Nuestros Proyectos</h2>
+      <div class="card">
+        <h3>Jaleo!</h3>
+        <p>Juego de mesa y fiesta con minijuegos y bromas interactivas para jugar en grupo.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contacto y Soporte</h2>
+      <div class="card">
+        <p>¿Tienes dudas, sugerencias o necesitas ayuda con alguna de nuestras aplicaciones?</p>
+        <p style="margin-top: 0.6rem;">Escríbenos a: <a href="mailto:carangostudios@gmail.com">carangostudios@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026–2027 Carango Studios</p>
+    </footer>
+  </main>
+</body>
+</html>
